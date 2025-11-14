@@ -1,0 +1,476 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+  
+html,
+body {
+  line-height: 1.4;
+  font-weight: 300;
+  font-family: "roboto", sans-serif;
+  overflow-x: hidden;
+}
+
+.hero_section {
+  background-image: url(LANDING\ PAGE.jpg);
+  width: 100%;
+  height: 100vh;
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+}
+
+
+
+@keyframes fadeInUp {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.text_container h2,
+.text_container h1 {
+  margin: 0;
+  opacity: 0;
+  transform: translateY(30px);
+  animation: fadeInUp 1s ease-out forwards;
+}
+
+.text_container h2 {
+  animation-delay: 0.3s;
+}
+
+.text_container h1 {
+  animation-delay: 0.8s;
+}
+
+.lg_text {
+  font-size: 2.5em;
+
+}
+
+
+
+.text_container {
+
+  color: rgb(249, 248, 252);
+  min-width: 900px;
+  margin: 0 auto;
+  padding-top: 64px;
+  text-align: center;
+
+}
+
+.lg_text {
+
+  font-size: 70px;
+  font-weight: 400;
+
+}
+
+.black_box {
+
+  background-color: black;
+  padding: 20px;
+}
+
+.black_box h2 {
+
+  color: beige;
+  font-weight: 300;
+  font-size: 70px;
+  text-align: center;
+}
+
+.black_box h2 span {
+  font-weight: 400;
+  font-size: 96px;
+}
+
+
+
+.card_content h3 {
+
+  text-align: center;
+  font-size: 18px;
+}
+
+.card_content {
+
+  align-items: center;
+  font-size: 15px;
+  padding: 10px;
+
+}
+
+
+
+.card_content p {
+  padding: 10px;
+
+}
+
+.key {
+  margin-bottom: 12px;
+
+}
+
+.work {
+  display: grid;
+  gap: 20px;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  max-width: 1100px;
+  margin: 40px auto;
+  padding: 0 16px
+}
+
+.card1,
+.card2,
+.card3 {
+  padding: 1px 0;
+  height: 450px;
+  border-radius: 10px;
+  box-shadow: 2px 5px 5px rgba(0, 0, 0, 0.1);
+  cursor: pointer;
+  transition: transform 0.2s ease-in-out;
+}
+
+.card1 {
+  max-width: 298px;
+}
+
+.card2 {
+  max-width: 276px;
+}
+
+
+.card3 {
+  max-width: 266px;
+}
+
+.card1:hover,
+.card2:hover,
+.card3:hover {
+  transform: scale(1.04);
+}
+
+.grid_item {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+}
+
+
+.card2_content {
+
+  padding: 20px;
+
+}
+
+.card2_content h3 {
+  margin-bottom: 10px;
+}
+
+
+.bottom_section {
+
+  display: flex;
+  justify-content: space-between;
+  margin-top: 40px;
+
+}
+
+.contact {
+  background-color: #101d47;
+  width: 50%;
+
+}
+
+.about {
+  background-color: #b3153c;
+  width: 50%;
+
+}
+
+
+.img {
+  border-radius: 10px;
+}
+
+.work {
+  padding: 38px;
+}
+
+
+
+.contact,
+.about {
+
+  min-height: 300px;
+  text-align: center;
+  color: white;
+  padding: 20px;
+  width: 100%;
+}
+
+.contact h2,
+.about h2 {
+
+  font-size: 60px;
+  font-weight: 300;
+}
+
+
+.contact h1 {
+
+  font-weight: 300;
+  padding: 12px;
+}
+
+
+.contact p a {
+  color: white;
+}
+
+
+.contact p,
+.about p {
+  font-size: 20px;
+  line-height: 1.8;
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+
+footer {
+  text-align: center;
+  text-transform: uppercase;
+  background: black;
+  color: white;
+  padding: 30px;
+}
+
+
+.black_box h2 {
+  color: beige;
+  font-weight: 300;
+  font-size: 70px;
+  text-align: center;
+  animation: slideInLeft 1s ease-in-out;
+}
+
+
+@keyframes bloomIn {
+  0% {
+    opacity: 0;
+    transform: scale(0.5);
+  }
+
+  100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+.black_box h2 {
+  color: beige;
+  font-weight: 300;
+  font-size: 70px;
+  text-align: center;
+  animation: bloomIn 3s ease-out forwards;
+  opacity: 0;
+}
+
+
+
+
+
+@keyframes fadeInScale {
+  0% {
+    opacity: 0;
+    transform: scale(0.9);
+  }
+
+  100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+.card1,
+.card2,
+.card3 {
+  animation: fadeInScale 1s ease-in-out;
+}
+
+
+
+
+.contact_form {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  max-width: 500px;
+  margin: 0 auto;
+  padding-top: 20px;
+}
+
+.contact_form input,
+.contact_form textarea {
+  padding: 14px;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  font-family: "Roboto", sans-serif;
+  background-color: lch(41.79% 53.03 283.67);
+  color: white;
+  resize: none;
+}
+
+.contact_form input::placeholder,
+.contact_form textarea::placeholder {
+  color: #ddd;
+}
+
+.contact_form button {
+  background-color: #f39421;
+  color: white;
+  padding: 14px;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background 0.3s ease-in-out;
+}
+
+.contact_form button:hover {
+  background-color: #06460d;
+}
+
+footer {
+  text-align: center;
+  text-transform: uppercase;
+  background: black;
+  color: white;
+  padding: 30px;
+  font-size: 24px;
+  font-weight: bold;
+  letter-spacing: 2px;
+  animation: glow 3s ease-in-out infinite;
+  position: relative;
+  white-space: nowrap;
+  overflow: hidden;
+}
+
+footer span {
+  position: absolute;
+  animation: moveText 6s linear infinite;
+  white-space: nowrap;
+}
+
+@keyframes glow {
+  0% {
+    text-shadow: 0 0 5px #fff, 0 0 10px #fff, 0 0 15px #ff0080, 0 0 20px #ff0080;
+  }
+
+  50% {
+    text-shadow: 0 0 10px #fff, 0 0 20px #ff0080, 0 0 30px #ff0080, 0 0 40px #ff0080;
+  }
+
+  100% {
+    text-shadow: 0 0 5px #fff, 0 0 10px #fff, 0 0 15px #ff0080, 0 0 20px #ff0080;
+  }
+}
+
+@keyframes moveText {
+  0% {
+    transform: translateX(-100%);
+  }
+
+  50% {
+    transform: translateX(50%);
+  }
+
+  100% {
+    transform: translateX(-100%);
+  }
+}
+
+@media screen and (max-width: 858px) {
+
+
+
+  .hero_section {
+    background-image: url('LANDING PAGE.jpg');
+    width: 100%;
+    min-height: 50vh;
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+  }
+
+
+  .text_container {
+    padding: 155px 41px;
+    text-align: center;
+    min-width: auto;
+  }
+
+
+  .lg_text {
+    font-size: 32px;
+  }
+
+  .black_box h2 {
+
+    font-size: 24px;
+  }
+
+  .black_box h2 span {
+
+    font-weight: 400;
+    font-size: 32px;
+  }
+
+  .bottom_section {
+
+    flex-direction: column;
+    justify-content: center;
+  }
+
+  .contact h2,
+  .about h2 {
+
+    font-size: 32px;
+    font-weight: 400;
+
+  }
+
+  .contact h1 {
+    font-size: 20px;
+  }
+
+  .work {
+    padding: 38px;
+  }
+
+  .contact p,
+  .about p {
+    font-size: 18px;
+  }
+
+
+
+}
